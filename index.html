@@ -1,0 +1,946 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Del Norte High School Choir</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style id="css">
+/* Del Norte school colors: navy #001d3d, forest green #0f3f2e, olive #858d63, gold #c5ae70. Layout: sticky section nav over a single scrolling page; a five-line staff motif divides sections; audience switch filters content for students or parents. Editors get an in-place edit mode. */
+:root {
+  --bg: #f4f5f0;
+  --surface: #ffffff;
+  --ink: #001d3d;
+  --muted: #4a5668;
+  --line: #dcdfd3;
+  --robe: #0f3f2e;
+  --robe-soft: #e5ece6;
+  --brass: #7d6a2f;
+  --on-robe: #ffffff;
+  --gold: #c5ae70;
+  --sage: #5f6745;
+  --feature-bg: #001d3d;
+  --feature-fg: #f6f1e1;
+  --feature-accent: #c5ae70;
+  --font-display: "Libre Caslon Display", "Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --font-heading: "Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --font-body: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #04121f; --surface: #0b1e31; --ink: #eef0ea; --muted: #a8b2bd; --line: #1e3349;
+    --robe: #d4c088; --robe-soft: #1b2e2a; --brass: #c5ae70; --on-robe: #001d3d; --gold: #c5ae70; --sage: #aab38a;
+    --feature-bg: #0f3f2e; --feature-fg: #f6f1e1; --feature-accent: #d9c68f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #04121f; --surface: #0b1e31; --ink: #eef0ea; --muted: #a8b2bd; --line: #1e3349;
+  --robe: #d4c088; --robe-soft: #1b2e2a; --brass: #c5ae70; --on-robe: #001d3d; --gold: #c5ae70; --sage: #aab38a;
+  --feature-bg: #0f3f2e; --feature-fg: #f6f1e1; --feature-accent: #d9c68f; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.6; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; margin: 0; }
+h1, h2 { font-family: var(--font-display); font-weight: 400; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); }
+h3 { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; }
+p { margin: 0; }
+a { color: var(--robe); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; border-radius: 4px; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--robe); }
+.muted { color: var(--muted); }
+
+/* Header + nav */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-top: 3px solid var(--gold); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 1rem; padding-block: 0.7rem; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--font-heading); font-weight: 700; font-size: 1.12rem; }
+.brand svg { width: 30px; height: 30px; flex: none; }
+nav.sections { display: flex; gap: 0.25rem; overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
+nav.sections a { white-space: nowrap; text-decoration: none; color: var(--muted); padding: 0.35rem 0.65rem; border-radius: 999px; font-size: 0.95rem; }
+nav.sections a:hover { color: var(--ink); background: var(--robe-soft); }
+
+/* Audience switch */
+.who { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--bg); }
+.who button { font: inherit; font-size: 0.9rem; border: 0; background: transparent; color: var(--muted); padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer; }
+.who button[aria-pressed="true"] { background: var(--robe); color: var(--on-robe); font-weight: 700; }
+
+/* Hero */
+.hero { padding-block: 3.5rem 2.5rem; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center; }
+.hero-grid > div { min-width: 0; }
+.hero h1 { font-size: clamp(2.7rem, 6.5vw, 4.6rem); line-height: 1.05; letter-spacing: -0.01em; }
+.hero h1 .accent { font-style: italic; font-family: var(--font-heading); font-weight: 400; }
+.hero h1 .accent { color: var(--robe); }
+.hero p.lede { margin-top: 1rem; font-size: 1.15rem; max-width: 34rem; color: var(--muted); }
+.next { background: var(--feature-bg); color: var(--feature-fg); border-top: 5px solid var(--gold); border-radius: 18px; padding: 1.6rem; display: grid; gap: 0.9rem; min-width: 0; }
+.next .eyebrow { color: var(--feature-accent); }
+.next h2 { font-size: 2rem; }
+.next dl { display: grid; grid-template-columns: auto 1fr; gap: 0.35rem 1rem; margin: 0; }
+.next dt { font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.8; padding-top: 0.15rem; }
+.next dd { margin: 0; font-weight: 700; min-width: 0; }
+.countdown { display: flex; gap: 1.2rem; font-variant-numeric: lining-nums tabular-nums; }
+.countdown div { display: grid; }
+.countdown b { color: var(--feature-accent); font-family: var(--font-display); font-weight: 400; font-size: 2.4rem; line-height: 1; }
+.countdown small { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.8; }
+
+/* Staff-line divider */
+.staff { height: 34px; background: repeating-linear-gradient(to bottom, var(--line) 0 1px, transparent 1px 8px); margin-block: 0.5rem; position: relative; }
+.staff::after { content: "𝄞"; position: absolute; left: max(16px, env(safe-area-inset-left, 0px)); top: -18px; font-size: 3.4rem; line-height: 1; color: var(--sage); }
+
+section.block { padding-block: 2.5rem; }
+.block-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.block-head > div { min-width: 0; }
+.block-head p { max-width: 36rem; }
+
+/* Announcements */
+.news { display: grid; gap: 0.8rem; }
+.news article { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.2rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+.news article > div { min-width: 0; }
+.news time { font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); padding-top: 0.2rem; }
+.news h3 { margin-bottom: 0.3rem; }
+.tag { display: inline-block; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.1rem 0.5rem; border-radius: 4px; background: var(--robe-soft); color: var(--robe); margin-left: 0.4rem; vertical-align: 2px; }
+.tag.urgent { background: var(--brass); color: var(--surface); }
+
+/* Calendar */
+.filters { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.filters button { font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer; }
+.filters button[aria-pressed="true"] { border-color: var(--robe); color: var(--robe); font-weight: 700; }
+.cal { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.cal-row { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 1rem; align-items: center; padding: 0.95rem 1.2rem; border-top: 1px solid var(--line); }
+.cal-row:first-child { border-top: 0; }
+.cal-row.past { opacity: 0.55; }
+.cal-date { text-align: center; font-variant-numeric: lining-nums tabular-nums; }
+.cal-date b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; line-height: 1; }
+.cal-date small { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.cal-info { min-width: 0; }
+.cal-info p { color: var(--muted); font-size: 0.95rem; }
+.cal-note { margin-top: 0.8rem; font-size: 0.9rem; }
+.kind { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.2rem 0.55rem; border-radius: 4px; white-space: nowrap; border: 1px solid currentColor; }
+.kind.concert { color: var(--robe); }
+.kind.rehearsal { color: var(--sage); }
+.kind.deadline { color: var(--brass); }
+.kind.event { color: var(--ink); }
+
+/* Ensembles */
+.ens { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.ens article { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.3rem; display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
+.voices { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.voices span { font-family: var(--font-mono); font-size: 0.75rem; padding: 0.1rem 0.45rem; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
+.ens .when { font-size: 0.95rem; }
+
+/* Two-col info */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.panel { min-width: 0; }
+.panel h3 { margin-bottom: 0.8rem; }
+.panel-note { margin-top: 0.8rem; }
+ul.check { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+ul.check li { padding-left: 1.6rem; position: relative; }
+ul.check li::before { content: "♪"; position: absolute; left: 0; color: var(--brass); font-weight: 700; }
+
+/* Resources */
+.res { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+.res-card { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.2rem; min-width: 0; }
+a.res-card:hover { border-color: var(--robe); }
+.res-card .arrow { grid-row: span 2; align-self: center; color: var(--robe); font-size: 1.2rem; }
+.res-card small { color: var(--muted); font-size: 0.9rem; }
+.res-card.nolink .arrow { color: var(--muted); font-size: 0.75rem; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.res-card .ed { grid-column: 1 / -1; }
+
+/* FAQ */
+details, .faq-ed { border-top: 1px solid var(--line); padding-block: 0.9rem; }
+details:last-child, .faq-ed:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style-position: outside; }
+details p, .faq-ed p { margin-top: 0.6rem; color: var(--muted); max-width: 44rem; }
+.faq-ed h3 { font-family: var(--font-body); font-size: 1.05rem; }
+.tag, .kind, .next dt, .person .role, .cal-date small, .news time { font-weight: 600; letter-spacing: 0.1em; }
+summary { font-family: var(--font-heading); }
+
+/* Where to find us */
+.social { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 1rem; }
+.social-card { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: var(--ink); min-width: 0; }
+a.social-card:hover { border-color: var(--robe); }
+.social-icon { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; background: var(--robe-soft); color: var(--robe); flex: none; }
+.social-icon svg { width: 26px; height: 26px; }
+.social-text { display: grid; flex: 1; min-width: 0; }
+.social-text strong { font-family: var(--font-heading); font-size: 1.15rem; }
+.social-text small { color: var(--muted); font-family: var(--font-mono); font-size: 0.85rem; overflow-wrap: anywhere; }
+.social-card .arrow { color: var(--robe); font-size: 1.2rem; }
+.social-card .ed { flex-basis: 100%; margin-top: 0; }
+
+/* Contact */
+.contact { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.person { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem; display: grid; gap: 0.35rem; align-content: start; min-width: 0; }
+.person .role { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.copy { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; margin-top: 0.3rem; min-width: 0; }
+.copy code { font-family: var(--font-mono); font-size: 0.85rem; user-select: all; overflow-wrap: anywhere; }
+.copy button { font: inherit; font-size: 0.8rem; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 6px; padding: 0.15rem 0.55rem; cursor: pointer; }
+
+.photo { width: 76px; height: 76px; border-radius: 50%; overflow: hidden; background: var(--robe-soft); color: var(--robe); display: grid; place-items: center; margin-bottom: 0.5rem; box-shadow: 0 0 0 1px var(--line); flex: none; }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-empty { font-family: var(--font-heading); font-weight: 700; font-size: 1.5rem; letter-spacing: 0.02em; line-height: 1; }
+.photo-empty svg { width: 30px; height: 30px; display: block; }
+body.editing-on .photo.empty { box-shadow: none; outline: 2px dashed var(--robe); outline-offset: 2px; }
+.ed-photo { position: relative; font-size: 0.8rem; border: 1px solid var(--robe); color: var(--robe); background: var(--surface); border-radius: 6px; padding: 0.15rem 0.6rem; cursor: pointer; }
+.ed-photo:focus-within { outline: 3px solid var(--brass); outline-offset: 2px; }
+.vh { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; pointer-events: none; }
+
+footer { padding-block: 2.5rem; background: var(--feature-bg); color: var(--feature-fg); font-size: 0.9rem; border-top: 4px solid var(--gold); margin-top: 2rem; }
+body.editing-on footer [data-path] { outline-color: var(--feature-fg); }
+
+/* Editing */
+.edit-fab { position: fixed; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 20; font: inherit; font-weight: 700; font-size: 0.95rem; background: var(--ink); color: var(--bg); border: 0; border-radius: 999px; padding: 0.7rem 1.2rem; cursor: pointer; box-shadow: 0 6px 20px rgba(10, 12, 30, 0.25); }
+.edit-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--ink); color: var(--bg); padding-top: 0.75rem; padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; gap: 0.6rem 1rem; align-items: center; flex-wrap: wrap; }
+.edit-bar p { flex: 1 1 16rem; font-size: 0.95rem; min-width: 0; }
+.edit-bar .status { font-size: 0.9rem; font-weight: 700; color: inherit; flex-basis: 100%; order: 3; }
+.edit-bar .status:empty { display: none; }
+.edit-bar button { font: inherit; font-size: 0.95rem; border-radius: 8px; padding: 0.45rem 1rem; cursor: pointer; border: 1px solid var(--bg); background: transparent; color: var(--bg); }
+.edit-bar button.primary { background: var(--bg); color: var(--ink); font-weight: 700; }
+.edit-bar button:disabled { opacity: 0.5; cursor: default; }
+body.editing-on footer { padding-bottom: 8rem; }
+body.editing-on [data-path] { outline: 1px dashed var(--line); outline-offset: 3px; border-radius: 3px; cursor: text; min-width: 2ch; }
+body.editing-on [data-path]:hover { outline-color: var(--brass); }
+body.editing-on [data-path]:focus { outline: 2px solid var(--brass); }
+body.editing-on .next [data-path] { outline-color: var(--feature-fg); }
+body.editing-on .copy code { user-select: text; }
+[data-path]:empty::before { content: attr(data-ph); color: var(--muted); opacity: 0.8; font-weight: 400; }
+.next [data-path]:empty::before { color: var(--feature-fg); opacity: 0.6; }
+.ed { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: center; font-family: var(--font-body); font-size: 0.85rem; font-weight: 400; margin-top: 0.5rem; color: var(--muted); }
+.next .ed { color: var(--feature-fg); }
+.ed select, .ed input[type="date"], .ed input[type="datetime-local"], .ed input[type="url"] { font: inherit; padding: 0.25rem 0.45rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); max-width: 100%; }
+.ed input[type="url"] { flex: 1 1 14rem; min-width: 0; }
+.ed label { display: inline-flex; gap: 0.35rem; align-items: center; }
+.ed-del { font: inherit; font-size: 0.8rem; border: 1px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 6px; padding: 0.15rem 0.5rem; cursor: pointer; vertical-align: 2px; }
+.ed-del:hover { color: var(--robe); border-color: var(--robe); }
+.ed-add { margin-top: 0.8rem; font: inherit; font-size: 0.9rem; border: 1px dashed var(--robe); color: var(--robe); background: transparent; border-radius: 10px; padding: 0.5rem 1rem; cursor: pointer; justify-self: start; }
+.next .ed-add { border-color: var(--feature-fg); color: var(--feature-fg); margin-top: 0; }
+
+@media (max-width: 1240px) {
+  .top .wrap { justify-content: space-between; }
+  nav.sections { order: 3; flex-basis: 100%; margin-inline: -0.65rem; }
+}
+@media (max-width: 860px) {
+  .hero-grid, .two { grid-template-columns: 1fr; }
+  .res { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .news article { grid-template-columns: 1fr; gap: 0.3rem; }
+  .cal-row { grid-template-columns: 3.6rem 1fr; }
+  .cal-row .kind { grid-column: 2; justify-self: start; }
+  .top .wrap { gap: 0.6rem; }
+}
+</style>
+<div id="app"><header class="top"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--robe)"/><path d="M13 22.5a3 3 0 1 1-2-2.8V9l10-2.5v12.6a3 3 0 1 1-2-2.8V10.1l-6 1.5z" fill="var(--on-robe)"/></svg><span>Del Norte High School Choir</span></a><nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#contact">Contact</a></nav><div class="who" role="group" aria-label="Show information for"><button type="button" id="who-all" data-who="all" aria-pressed="true">Everyone</button><button type="button" id="who-students" data-who="students" aria-pressed="false">Students</button><button type="button" id="who-parents" data-who="parents" aria-pressed="false">Parents</button></div></div></header><main id="top"><div class="hero"><div class="wrap hero-grid"><div><p data-path="hero.eyebrow" class="eyebrow">Del Norte High School Choir</p><h1><span data-path="hero.h1a">Where everyone,</span> <span data-path="hero.h1b" class="accent">has a voice.</span></h1><p data-path="hero.lede" class="lede">Rehearsal times, concert dates, dress code, practice tracks and forms for choir students and their families, all in one place.</p></div><aside class="next" aria-label="Next concert"><p data-path="next.label" class="eyebrow">Next concert</p><h2 data-path="next.title">Winter Concert</h2><dl><dt data-path="next.rows.0.k">Date</dt><dd><span data-path="next.rows.0.v">Thursday, December 10</span></dd><dt data-path="next.rows.1.k">Time</dt><dd><span data-path="next.rows.1.v">7:00 PM</span></dd><dt data-path="next.rows.2.k">Where</dt><dd><span data-path="next.rows.2.v">PAC</span></dd><dt data-path="next.rows.3.k">Attendance</dt><dd><span data-path="next.rows.3.v">Mandatory</span></dd><dt data-path="next.rows.4.k">Dress</dt><dd><span data-path="next.rows.4.v">Formal concert attire</span></dd></dl><div class="countdown" id="countdown"><div><b>17</b><small>days</small></div><div><b>2</b><small>hours</small></div></div></aside></div></div><div class="staff" aria-hidden="true"></div><section class="block" id="news"><div class="wrap"><div class="block-head"><div><p data-path="sec.news.eyebrow" class="eyebrow">What&#39;s new</p><h2 data-path="sec.news.title">Announcements</h2></div></div><div class="news"><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.0.title">Trimester II concert on December 10</span> <span data-path="news.0.tag" class="tag urgent">Mandatory</span></h3><p data-path="news.0.body">All choir students perform Thursday, December 10 at 7:00 PM in the PAC. Wear formal concert attire. If you can&#39;t attend, a parent or guardian must tell Mrs. Wong in writing at least 2 weeks ahead.</p></div></article><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.1.title">Follow the choir online</span> <span data-path="news.1.tag" class="tag">Everyone</span></h3><p data-path="news.1.body">Find performance videos, photos and reminders on Instagram (@dnhschoirs) and YouTube (@delnortehighschoolchoirs1709). Links are in the Where to find us section below.</p></div></article></div></div></section><section class="block" id="calendar"><div class="wrap"><div class="block-head"><div><p data-path="sec.calendar.eyebrow" class="eyebrow">Mark your calendar</p><h2 data-path="sec.calendar.title">Upcoming dates</h2></div><div class="filters" role="group" aria-label="Filter dates"><button type="button" id="f-all" data-kind="all" aria-pressed="true">All</button><button type="button" id="f-concert" data-kind="concert" aria-pressed="false">Performances</button><button type="button" id="f-rehearsal" data-kind="rehearsal" aria-pressed="false">Rehearsals</button><button type="button" id="f-event" data-kind="event" aria-pressed="false">Events</button></div></div><div class="cal"><div class="cal-row"><div class="cal-date"><small>Dec</small><b>10</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.11.title">Trimester II concert</h3><p data-path="events.11.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>23</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.12.title">Night at the Museum</h3><p data-path="events.12.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>25</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.13.title">Trimester II concert (final exam)</h3><p data-path="events.13.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>8</b><small>Mon</small></div><div class="cal-info"><h3 data-path="events.14.title">Night at the Museum</h3><p data-path="events.14.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>9</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.15.title">Music Open House</h3><p data-path="events.15.note">Council students only</p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>16</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.16.title">Eighth Grade Night performance</h3><p data-path="events.16.note">Mandatory</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>26</b><small>Wed</small></div><div class="cal-info"><h3 data-path="events.17.title">Concert dress rehearsal</h3><p data-path="events.17.note">Mandatory</p></div><span class="kind rehearsal">Rehearsal</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>27</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.18.title">Trimester III concert (final exam)</h3><p data-path="events.18.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Jun</small><b>3</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.19.title">Graduation</h3><p data-path="events.19.note">Mandatory</p></div><span class="kind concert">Performance</span></div></div><p data-path="sec.calendar.note" class="muted cal-note">Mandatory performances count toward your grade. If you can&#39;t attend one, a parent or guardian must tell the director in writing at least 2 weeks ahead.</p></div></section><section class="block" id="ensembles"><div class="wrap"><div class="block-head"><div><p data-path="sec.ens.eyebrow" class="eyebrow">Our groups</p><h2 data-path="sec.ens.title">Ensembles &amp; rehearsal times</h2></div><p data-path="sec.ens.note" class="muted">All rehearsals are in Room M116 unless noted.</p></div><div class="ens"><article><h3 data-path="ensembles.0.name">Concert Choir</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.0.desc">Our largest mixed ensemble, open to all grades with no audition.</p><p class="when"><strong><span data-path="ensembles.0.whenLabel">Class:</span></strong> <span data-path="ensembles.0.when">3rd period, daily</span></p></article><article><h3 data-path="ensembles.1.name">Chamber Singers</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.1.desc">Auditioned group of advanced singers. Performs at festivals, football games, and community events.</p><p class="when"><strong><span data-path="ensembles.1.whenLabel">Rehearsal:</span></strong> <span data-path="ensembles.1.when">3rd period, daily</span></p></article></div></div></section><section class="block" id="concert-dress"><div class="wrap"><div class="block-head"><div><p data-path="sec.dress.eyebrow" class="eyebrow">What to wear </p><h2 data-path="sec.dress.title">Concert dress</h2></div></div><div class="two"><div class="panel"><h3 data-path="panels.0.title">Formal concert attire</h3><ul class="check"><li><span data-path="panels.0.items.0">Choir robe (issued by the school)</span></li><li><span data-path="panels.0.items.1">Plain black dress pants or a floor-length black skirt</span></li><li><span data-path="panels.0.items.2">Black closed-toe dress shoes/heels and black socks</span></li><li><span data-path="panels.0.items.3">No large jewelry, hats or strong fragrance</span></li><li><span data-path="panels.0.items.4">No phones or bags on performer </span></li></ul></div><div class="panel"><h3 data-path="panels.1.title">In-formal concert attire</h3><ul class="check"><li><span data-path="panels.1.items.0">Long blue jeans</span></li><li><span data-path="panels.1.items.1">Choir shirts</span></li><li><span data-path="panels.1.items.2">Fun pop of color</span></li><li><span data-path="panels.1.items.3">No phones or bags on performer </span></li></ul></div></div></div></section><section class="block" id="faq"><div class="wrap"><div class="block-head"><div><p data-path="sec.faq.eyebrow" class="eyebrow">Questions</p><h2 data-path="sec.faq.title">Frequently asked</h2></div></div><div><details><summary>How long do concerts usually last?</summary><p>About 75–90 minutes, including a short intermission. Students should be picked up 20 minutes after the final song, once robes are returned and the stage is struck.</p></details><details><summary>Does my student need prior singing experience?</summary><p>No. Concert Choir is open to all grades with no audition. Chamber Singers is an auditioned group for advanced singers.</p></details><details><summary>How can I help as a parent?</summary><p>Join the Choir Boosters; talk to Mrs.Wong and your students about where and when to help out. Volunteers help with concessions, ushering, uniforms, and trip chaperoning.</p></details><details><summary>Where can I donate?</summary><p>You can donate online through the DNHS graystep</p></details></div></div></section><section class="block" id="follow"><div class="wrap"><div class="block-head"><div><p data-path="sec.social.eyebrow" class="eyebrow">Follow along</p><h2 data-path="sec.social.title">Where to find us</h2></div><p data-path="sec.social.note" class="muted">Performance videos, photos and reminders from the choir program.</p></div><div class="social"><a class="social-card" href="https://www.instagram.com/dnhschoirs" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></span><span class="social-text"><strong data-path="social.0.label">Instagram</strong><small data-path="social.0.handle">@dnhschoirs</small></span><span class="arrow" aria-hidden="true">↗</span></a><a class="social-card" href="https://www.youtube.com/@delnortehighschoolchoirs1709" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="social-text"><strong data-path="social.1.label">YouTube</strong><small data-path="social.1.handle">@delnortehighschoolchoirs1709</small></span><span class="arrow" aria-hidden="true">↗</span></a></div></div></section><section class="block" id="contact"><div class="wrap"><div class="block-head"><div><p data-path="sec.contact.eyebrow" class="eyebrow">Get in touch</p><h2 data-path="sec.contact.title">Contact</h2></div><p data-path="sec.contact.note" class="muted">Email is the best way to reach us. </p></div><div class="contact"><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">RW</span></div><span data-path="contacts.0.role" class="role">Director</span><h3 data-path="contacts.0.name">Ruth Wong</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">CN</span></div><span data-path="contacts.1.role" class="role">President </span><h3 data-path="contacts.1.name">Chloe (Catt) Nguyen</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">AM</span></div><span data-path="contacts.2.role" class="role">Vice President</span><h3 data-path="contacts.2.name">Alyssa Milliron</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">SL</span></div><span data-path="contacts.3.role" class="role">PARLIAMENTARIAN/Fundraising Officer</span><h3 data-path="contacts.3.name">Siera Liu</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">YS</span></div><span data-path="contacts.4.role" class="role">Wed-Designer/Logistics lead</span><h3 data-path="contacts.4.name">Yahvi Sanam</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">ZK</span></div><span data-path="contacts.5.role" class="role">Social Media Manager</span><h3 data-path="contacts.5.name">Zahra Kamran</h3></div></div></div></section></main><footer><div class="wrap"><p data-path="site.footer">Del Norte High School Choir · 16601 Nighthawk Ln, San Diego, CA 92127</p></div></footer></div>
+<script type="application/json" id="state">{
+ "site": {
+  "name": "Del Norte High School Choir",
+  "footer": "Del Norte High School Choir · 16601 Nighthawk Ln, San Diego, CA 92127"
+ },
+ "hero": {
+  "eyebrow": "Del Norte High School Choir",
+  "h1a": "Where everyone,",
+  "h1b": "has a voice.",
+  "lede": "Rehearsal times, concert dates, dress code, practice tracks and forms for choir students and their families, all in one place."
+ },
+ "next": {
+  "label": "Next concert",
+  "title": "Winter Concert",
+  "countdownAt": "2026-12-10T19:00",
+  "rows": [
+   {
+    "k": "Date",
+    "v": "Thursday, December 10"
+   },
+   {
+    "k": "Time",
+    "v": "7:00 PM"
+   },
+   {
+    "k": "Where",
+    "v": "PAC"
+   },
+   {
+    "k": "Attendance",
+    "v": "Mandatory"
+   },
+   {
+    "k": "Dress",
+    "v": "Formal concert attire"
+   }
+  ]
+ },
+ "sec": {
+  "news": {
+   "eyebrow": "What's new",
+   "title": "Announcements",
+   "note": ""
+  },
+  "calendar": {
+   "eyebrow": "Mark your calendar",
+   "title": "Upcoming dates",
+   "note": "Mandatory performances count toward your grade. If you can't attend one, a parent or guardian must tell the director in writing at least 2 weeks ahead."
+  },
+  "ens": {
+   "eyebrow": "Our groups",
+   "title": "Ensembles & rehearsal times",
+   "note": "All rehearsals are in Room M116 unless noted."
+  },
+  "dress": {
+   "eyebrow": "What to wear ",
+   "title": "Concert dress",
+   "note": ""
+  },
+  "res": {
+   "eyebrow": "Download & practice",
+   "title": "Forms and practice music",
+   "note": ""
+  },
+  "faq": {
+   "eyebrow": "Questions",
+   "title": "Frequently asked",
+   "note": ""
+  },
+  "social": {
+   "eyebrow": "Follow along",
+   "title": "Where to find us",
+   "note": "Performance videos, photos and reminders from the choir program."
+  },
+  "contact": {
+   "eyebrow": "Get in touch",
+   "title": "Contact",
+   "note": "Email is the best way to reach us. "
+  }
+ },
+ "news": [
+  {
+   "date": "2026-11-24",
+   "title": "Trimester II concert on December 10",
+   "tag": "Mandatory",
+   "urgent": true,
+   "for": "all",
+   "body": "All choir students perform Thursday, December 10 at 7:00 PM in the PAC. Wear formal concert attire. If you can't attend, a parent or guardian must tell Mrs. Wong in writing at least 2 weeks ahead."
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Follow the choir online",
+   "tag": "Everyone",
+   "urgent": false,
+   "for": "all",
+   "body": "Find performance videos, photos and reminders on Instagram (@dnhschoirs) and YouTube (@delnortehighschoolchoirs1709). Links are in the Where to find us section below."
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-08-21",
+   "title": "Home football game",
+   "note": "Mandatory · if you can't attend, a parent or guardian must let the director know in writing 2 weeks ahead",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-08-28",
+   "title": "Home football game",
+   "note": "Mandatory · if you can't attend, a parent or guardian must let the director know in writing 2 weeks ahead",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-09-01",
+   "title": "Back to School Night performance",
+   "note": "Mandatory",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-09-04",
+   "title": "Home football game",
+   "note": "Mandatory · if you can't attend, a parent or guardian must let the director know in writing 2 weeks ahead",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-10-09",
+   "title": "Home football game",
+   "note": "Mandatory · if you can't attend, a parent or guardian must let the director know in writing 2 weeks ahead",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "Home football game",
+   "note": "Mandatory · if you can't attend, a parent or guardian must let the director know in writing 2 weeks ahead",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-10-23",
+   "title": "Audition workshop",
+   "note": "Optional · helps you prepare for musical auditions",
+   "kind": "event"
+  },
+  {
+   "date": "2026-10-26",
+   "title": "Musical auditions and callbacks (day 1)",
+   "note": "Optional",
+   "kind": "event"
+  },
+  {
+   "date": "2026-10-27",
+   "title": "Musical auditions and callbacks (day 2)",
+   "note": "Optional",
+   "kind": "event"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Trimester I concert (final exam)",
+   "note": "Mandatory · 7:00 PM · PAC",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Night at the Museum",
+   "note": "",
+   "kind": "event"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Trimester II concert",
+   "note": "Mandatory · 7:00 PM · PAC",
+   "kind": "concert"
+  },
+  {
+   "date": "2027-02-23",
+   "title": "Night at the Museum",
+   "note": "",
+   "kind": "event"
+  },
+  {
+   "date": "2027-02-25",
+   "title": "Trimester II concert (final exam)",
+   "note": "Mandatory · 7:00 PM · PAC",
+   "kind": "concert"
+  },
+  {
+   "date": "2027-03-08",
+   "title": "Night at the Museum",
+   "note": "",
+   "kind": "event"
+  },
+  {
+   "date": "2027-03-09",
+   "title": "Music Open House",
+   "note": "Council students only",
+   "kind": "event"
+  },
+  {
+   "date": "2027-03-16",
+   "title": "Eighth Grade Night performance",
+   "note": "Mandatory",
+   "kind": "concert"
+  },
+  {
+   "date": "2027-05-26",
+   "title": "Concert dress rehearsal",
+   "note": "Mandatory",
+   "kind": "rehearsal"
+  },
+  {
+   "date": "2027-05-27",
+   "title": "Trimester III concert (final exam)",
+   "note": "Mandatory · 7:00 PM · PAC",
+   "kind": "concert"
+  },
+  {
+   "date": "2027-06-03",
+   "title": "Graduation",
+   "note": "Mandatory",
+   "kind": "concert"
+  }
+ ],
+ "ensembles": [
+  {
+   "name": "Concert Choir",
+   "voices": "S A T B",
+   "desc": "Our largest mixed ensemble, open to all grades with no audition.",
+   "whenLabel": "Class:",
+   "when": "3rd period, daily"
+  },
+  {
+   "name": "Chamber Singers",
+   "voices": "S A T B",
+   "desc": "Auditioned group of advanced singers. Performs at festivals, football games, and community events.",
+   "whenLabel": "Rehearsal:",
+   "when": "3rd period, daily"
+  }
+ ],
+ "panels": [
+  {
+   "title": "Formal concert attire",
+   "items": [
+    "Choir robe (issued by the school)",
+    "Plain black dress pants or a floor-length black skirt",
+    "Black closed-toe dress shoes/heels and black socks",
+    "No large jewelry, hats or strong fragrance",
+    "No phones or bags on performer "
+   ],
+   "note": ""
+  },
+  {
+   "title": "In-formal concert attire",
+   "items": [
+    "Long blue jeans",
+    "Choir shirts",
+    "Fun pop of color",
+    "No phones or bags on performer "
+   ],
+   "note": ""
+  }
+ ],
+ "resources": [
+  {
+   "title": "Choir handbook 2026–27",
+   "sub": "Policies, grading and attendance",
+   "url": "",
+   "for": "all"
+  },
+  {
+   "title": "Permission & medical form",
+   "sub": "Required before any off-campus trip",
+   "url": "",
+   "for": "parents"
+  },
+  {
+   "title": "Practice tracks by voice part",
+   "sub": "Soprano, alto, tenor and bass recordings",
+   "url": "",
+   "for": "students"
+  },
+  {
+   "title": "Winter Concert sheet music",
+   "sub": "PDFs for home practice only",
+   "url": "",
+   "for": "students"
+  },
+  {
+   "title": "Choir Boosters volunteer sign-up",
+   "sub": "Ushers, concessions and chaperones",
+   "url": "",
+   "for": "parents"
+  },
+  {
+   "title": "Pay fees online",
+   "sub": "Choir fee ($40) and tour deposit",
+   "url": "",
+   "for": "parents"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long do concerts usually last?",
+   "a": "About 75–90 minutes, including a short intermission. Students should be picked up 20 minutes after the final song, once robes are returned and the stage is struck.",
+   "for": "parents"
+  },
+  {
+   "q": "Does my student need prior singing experience?",
+   "a": "No. Concert Choir is open to all grades with no audition. Chamber Singers is an auditioned group for advanced singers.",
+   "for": "all"
+  },
+  {
+   "q": "How can I help as a parent?",
+   "a": "Join the Choir Boosters; talk to Mrs.Wong and your students about where and when to help out. Volunteers help with concessions, ushering, uniforms, and trip chaperoning.",
+   "for": "parents"
+  },
+  {
+   "q": "Where can I donate?",
+   "a": "You can donate online through the DNHS graystep",
+   "for": "all"
+  }
+ ],
+ "social": [
+  {
+   "label": "Instagram",
+   "handle": "@dnhschoirs",
+   "url": "https://www.instagram.com/dnhschoirs"
+  },
+  {
+   "label": "YouTube",
+   "handle": "@delnortehighschoolchoirs1709",
+   "url": "https://www.youtube.com/@delnortehighschoolchoirs1709"
+  }
+ ],
+ "contacts": [
+  {
+   "role": "Director",
+   "name": "Ruth Wong",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  },
+  {
+   "role": "President ",
+   "name": "Chloe (Catt) Nguyen",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  },
+  {
+   "role": "Vice President",
+   "name": "Alyssa Milliron",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  },
+  {
+   "role": "PARLIAMENTARIAN/Fundraising Officer",
+   "name": "Siera Liu",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  },
+  {
+   "role": "Wed-Designer/Logistics lead",
+   "name": "Yahvi Sanam",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  },
+  {
+   "role": "Social Media Manager",
+   "name": "Zahra Kamran",
+   "detail": "",
+   "email": "",
+   "for": "all"
+  }
+ ]
+}</script>
+<script id="app-js">
+(function () {
+  "use strict";
+  var SKELETON = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+  var HEAD_EXTRA = '<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">';
+  var LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--robe)"/><path d="M13 22.5a3 3 0 1 1-2-2.8V9l10-2.5v12.6a3 3 0 1 1-2-2.8V10.1l-6 1.5z" fill="var(--on-robe)"/></svg>';
+  var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var DAYS = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var KINDS = [["concert","Performance"],["rehearsal","Rehearsal"],["event","Event"],["deadline","Deadline"]];
+  var AUD = [["all","Everyone"],["students","Students"],["parents","Parents"]];
+
+  var savedJSON = document.getElementById("state").textContent;
+  var state = JSON.parse(savedJSON);
+  var app = document.getElementById("app");
+  var view = { who: "all", kind: "all" };
+  var editing = false, canEdit = false, artifactApi = null, assetsApi = null, saving = false, status = "";
+
+  var probe = document.createElement("div");
+  try { probe.contentEditable = "plaintext-only"; } catch (e) {}
+  var CE = probe.contentEditable === "plaintext-only" ? "plaintext-only" : "true";
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function get(p) { return p.split(".").reduce(function (o, k) { return o == null ? o : o[k]; }, state); }
+  function set(p, v) { var ks = p.split("."), o = state; for (var i = 0; i < ks.length - 1; i++) o = o[ks[i]]; o[ks[ks.length - 1]] = v; }
+  function parseDate(d) { var p = String(d || "").split("-"); var dt = new Date(+p[0], +p[1] - 1, +p[2]); return isNaN(dt) ? null : dt; }
+  function isoToday() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function shortDate(iso) { var d = parseDate(iso); return d ? MONTHS[d.getMonth()] + " " + d.getDate() : ""; }
+
+  function platformIcon(url) {
+    var host = "";
+    try { host = new URL(url).hostname; } catch (e) {}
+    var a = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">';
+    if (/instagram\.com$/.test(host)) return a + '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>';
+    if (/(youtube\.com|youtu\.be)$/.test(host)) return a + '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>';
+    if (/(facebook\.com)$/.test(host)) return a + '<path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H7v3.5h2V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></svg>';
+    return a + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
+  }
+
+  function photoSrc(v) { v = String(v || ""); return (v.indexOf("/_blob/") === 0 || /^https:\/\//i.test(v)) ? v : ""; }
+  function initials(name) {
+    var w = String(name || "").replace(/\(.*?\)/g, " ").split(/\s+/).filter(function (x) { return /[A-Za-z]/.test(x); });
+    return w.slice(0, 2).map(function (x) { return x.match(/[A-Za-z]/)[0].toUpperCase(); }).join("");
+  }
+  var CAMERA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+
+  function countdownInner() {
+    var at = new Date(state.next.countdownAt || "");
+    if (isNaN(at)) return "";
+    var ms = at - new Date();
+    if (ms <= 0 && ms > -6 * 36e5) return "<div><b>Tonight!</b></div>";
+    if (ms <= 0) return "";
+    return "<div><b>" + Math.floor(ms / 864e5) + "</b><small>days</small></div><div><b>" + (Math.floor(ms / 36e5) % 24) + "</b><small>hours</small></div>";
+  }
+
+  // Builds the page markup from state. E = edit mode, V = view filters, forSave = output for publishing.
+  function page(E, V, forSave) {
+    function t(tag, path, cls, ph) {
+      var a = ' data-path="' + path + '"' + (cls ? ' class="' + cls + '"' : "");
+      if (E) a += ' contenteditable="' + CE + '" spellcheck="true" data-ph="' + esc(ph || "Type here") + '"';
+      return "<" + tag + a + ">" + esc(get(path)) + "</" + tag + ">";
+    }
+    function sel(path, opts, label) {
+      var v = get(path);
+      return '<select data-field="' + path + '" aria-label="' + label + '">' + opts.map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === v ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + "</select>";
+    }
+    function del(path, text) { return '<button type="button" class="ed-del" data-del="' + path + '" aria-label="Remove">' + (text || "✕") + "</button>"; }
+    function add(path, label) { return E ? '<button type="button" class="ed-add" data-add="' + path + '">+ ' + label + "</button>" : ""; }
+    function fits(f) { return E || V.who === "all" || !f || f === "all" || f === V.who; }
+    function audSel(p) { return "<label>Show to " + sel(p + ".for", AUD, "Show to") + "</label>"; }
+    function head(key, right, noteBelow) {
+      var s = "sec." + key, note = get(s + ".note");
+      return '<div class="block-head"><div>' + t("p", s + ".eyebrow", "eyebrow", "Small label") + t("h2", s + ".title", "", "Section heading") + "</div>" +
+        (!noteBelow && (E || note) ? t("p", s + ".note", "muted", "Optional note (leave empty to hide)") : "") + (right || "") + "</div>";
+    }
+    function indexed(arr) { return arr.map(function (x, i) { return [x, i]; }); }
+
+    var h = "";
+    // Header
+    h += '<header class="top"><div class="wrap">' +
+      (E ? '<span class="brand">' + LOGO + t("span", "site.name", "", "Choir name") + "</span>"
+         : '<a class="brand" href="#top">' + LOGO + "<span>" + esc(state.site.name) + "</span></a>") +
+      '<nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#contact">Contact</a></nav>' +
+      (E ? "" : '<div class="who" role="group" aria-label="Show information for">' + AUD.map(function (a) {
+        return '<button type="button" id="who-' + a[0] + '" data-who="' + a[0] + '" aria-pressed="' + (V.who === a[0]) + '">' + a[1] + "</button>";
+      }).join("") + "</div>") + "</div></header>";
+
+    // Hero
+    h += '<main id="top"><div class="hero"><div class="wrap hero-grid"><div>' + t("p", "hero.eyebrow", "eyebrow", "School and season") +
+      "<h1>" + t("span", "hero.h1a", "", "Headline") + " " + t("span", "hero.h1b", "accent", "Highlighted words") + "</h1>" +
+      t("p", "hero.lede", "lede", "Short introduction") + "</div>";
+    h += '<aside class="next" aria-label="Next concert">' + t("p", "next.label", "eyebrow", "Label") + t("h2", "next.title", "", "Event name") + "<dl>" +
+      state.next.rows.map(function (r, i) {
+        var p = "next.rows." + i;
+        return t("dt", p + ".k", "", "Label") + "<dd>" + t("span", p + ".v", "", "Detail") + (E ? " " + del(p) : "") + "</dd>";
+      }).join("") + "</dl>" + add("next.rows", "Add detail") +
+      '<div class="countdown" id="countdown">' + countdownInner() + "</div>" +
+      (E ? '<div class="ed"><label>Countdown to <input type="datetime-local" data-field="next.countdownAt" value="' + esc(state.next.countdownAt) + '"></label></div>' : "") +
+      "</aside></div></div>";
+
+    h += '<div class="staff" aria-hidden="true"></div>';
+
+    // News
+    var news = indexed(state.news).sort(function (a, b) { return String(b[0].date).localeCompare(String(a[0].date)); }).filter(function (x) { return fits(x[0].for); });
+    h += '<section class="block" id="news"><div class="wrap">' + head("news") + '<div class="news">' + news.map(function (x) {
+      var n = x[0], p = "news." + x[1];
+      return '<article><time datetime="' + esc(n.date) + '">' + shortDate(n.date) + "</time><div><h3>" + t("span", p + ".title", "", "Headline") +
+        (E || n.tag ? " " + t("span", p + ".tag", "tag" + (n.urgent ? " urgent" : ""), "Label") : "") + "</h3>" + t("p", p + ".body", "", "Details") +
+        (E ? '<div class="ed"><input type="date" data-field="' + p + '.date" value="' + esc(n.date) + '" aria-label="Date">' + audSel(p) +
+          '<label><input type="checkbox" data-field="' + p + '.urgent"' + (n.urgent ? " checked" : "") + "> Highlight label</label>" + del(p, "Remove") + "</div>" : "") +
+        "</div></article>";
+    }).join("") + (news.length ? "" : '<p class="muted">No announcements right now.</p>') + "</div>" + add("news", "Add announcement") + "</div></section>";
+
+    // Calendar
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var evs = indexed(state.events).sort(function (a, b) { return String(a[0].date).localeCompare(String(b[0].date)); }).filter(function (x) {
+      var d = parseDate(x[0].date);
+      return E || (d && d >= today && (V.kind === "all" || x[0].kind === V.kind));
+    });
+    var filters = E ? "" : '<div class="filters" role="group" aria-label="Filter dates">' + [["all", "All"], ["concert", "Performances"], ["rehearsal", "Rehearsals"], ["event", "Events"]].map(function (k) {
+      return '<button type="button" id="f-' + k[0] + '" data-kind="' + k[0] + '" aria-pressed="' + (V.kind === k[0]) + '">' + k[1] + "</button>";
+    }).join("") + "</div>";
+    h += '<section class="block" id="calendar"><div class="wrap">' + head("calendar", filters, true) + '<div class="cal">' + (evs.length ? evs.map(function (x) {
+      var e = x[0], p = "events." + x[1], d = parseDate(e.date);
+      var kind = KINDS.some(function (k) { return k[0] === e.kind; }) ? e.kind : "rehearsal";
+      var label = KINDS.filter(function (k) { return k[0] === kind; })[0][1];
+      return '<div class="cal-row' + (d && d < today ? " past" : "") + '"><div class="cal-date">' +
+        (d ? "<small>" + MONTHS[d.getMonth()] + "</small><b>" + d.getDate() + "</b><small>" + DAYS[d.getDay()] + "</small>" : "<small>No date</small>") +
+        '</div><div class="cal-info">' + t("h3", p + ".title", "", "Event name") + t("p", p + ".note", "", "Time and place") +
+        (E ? '<div class="ed"><input type="date" data-field="' + p + '.date" value="' + esc(e.date) + '" aria-label="Date">' + sel(p + ".kind", KINDS, "Type") + del(p, "Remove") + "</div>" : "") +
+        '</div><span class="kind ' + kind + '">' + label + "</span></div>";
+    }).join("") : '<div class="cal-row"><div></div><div class="cal-info"><p>No upcoming dates in this category.</p></div></div>') + "</div>" +
+      add("events", "Add date") + (E || state.sec.calendar.note ? t("p", "sec.calendar.note", "muted cal-note", "Optional note (leave empty to hide)") : "") + "</div></section>";
+
+    // Ensembles
+    h += '<section class="block" id="ensembles"><div class="wrap">' + head("ens") + '<div class="ens">' + state.ensembles.map(function (g, i) {
+      var p = "ensembles." + i;
+      var voices = E ? t("span", p + ".voices", "", "Voice parts, e.g. S A T B")
+        : String(g.voices || "").split(/\s+/).filter(Boolean).map(function (v) { return "<span>" + esc(v) + "</span>"; }).join("");
+      return "<article>" + t("h3", p + ".name", "", "Ensemble name") + '<div class="voices">' + voices + "</div>" + t("p", p + ".desc", "", "Description") +
+        '<p class="when"><strong>' + t("span", p + ".whenLabel", "", "Label") + "</strong> " + t("span", p + ".when", "", "When it meets") + "</p>" +
+        (E ? '<div class="ed">' + del(p, "Remove ensemble") + "</div>" : "") + "</article>";
+    }).join("") + "</div>" + add("ensembles", "Add ensemble") + "</div></section>";
+
+    // Dress and grading
+    h += '<section class="block" id="concert-dress"><div class="wrap">' + head("dress") + '<div class="two">' + state.panels.map(function (pn, i) {
+      var p = "panels." + i;
+      return '<div class="panel">' + t("h3", p + ".title", "", "Heading") + '<ul class="check">' + pn.items.map(function (it, j) {
+        return "<li>" + t("span", p + ".items." + j, "", "List item") + (E ? " " + del(p + ".items." + j) : "") + "</li>";
+      }).join("") + "</ul>" + add(p + ".items", "Add line") + (E || pn.note ? t("p", p + ".note", "muted panel-note", "Optional note (leave empty to hide)") : "") + "</div>";
+    }).join("") + "</div></div></section>";
+
+    // FAQ
+    h += '<section class="block" id="faq"><div class="wrap">' + head("faq") + "<div>" + indexed(state.faq).filter(function (x) { return fits(x[0].for); }).map(function (x) {
+      var f = x[0], p = "faq." + x[1];
+      if (E) return '<div class="faq-ed">' + t("h3", p + ".q", "", "Question") + t("p", p + ".a", "", "Answer") + '<div class="ed">' + audSel(p) + del(p, "Remove") + "</div></div>";
+      return "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>";
+    }).join("") + "</div>" + add("faq", "Add question") + "</div></section>";
+
+    // Where to find us
+    h += '<section class="block" id="follow"><div class="wrap">' + head("social") + '<div class="social">' + indexed(state.social || []).map(function (x) {
+      var s = x[0], p = "social." + x[1], ok = /^https:\/\//i.test(s.url || "");
+      var inner = '<span class="social-icon" aria-hidden="true">' + platformIcon(s.url) + '</span><span class="social-text">' + t("strong", p + ".label", "", "Name, e.g. Instagram") + t("small", p + ".handle", "", "Account name") + "</span>";
+      if (E) return '<div class="social-card">' + inner + '<div class="ed"><input type="url" placeholder="Paste link, starting with https://" data-field="' + p + '.url" value="' + esc(s.url) + '" aria-label="Link address">' + del(p, "Remove") + "</div></div>";
+      return ok ? '<a class="social-card" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + inner + '<span class="arrow" aria-hidden="true">↗</span></a>' : '<div class="social-card">' + inner + "</div>";
+    }).join("") + "</div>" + add("social", "Add link") + "</div></section>";
+
+    // Contacts
+    h += '<section class="block" id="contact"><div class="wrap">' + head("contact") + '<div class="contact">' + indexed(state.contacts).filter(function (x) { return fits(x[0].for); }).map(function (x) {
+      var p = "contacts." + x[1], c = x[0], src = photoSrc(c.photo), ini = initials(c.name);
+      var photo = '<div class="photo' + (src ? "" : " empty") + '">' + (src ? '<img src="' + esc(src) + '" alt="' + esc(c.name ? "Photo of " + c.name : "Contact photo") + '" loading="lazy">'
+        : '<span class="photo-empty" aria-hidden="true">' + (ini ? esc(ini) : CAMERA) + "</span>") + "</div>";
+      var photoCtl = E ? (assetsApi ? '<label class="ed-photo">' + (src ? "Change photo" : "Add photo") + '<input type="file" class="vh" accept="image/*" data-photo="' + p + '"></label>' + (src ? '<button type="button" class="ed-del" data-unphoto="' + p + '">Remove photo</button>' : "")
+        : "<span>Photo uploads aren't available in this view.</span>") : "";
+      return '<div class="person">' + photo + t("span", p + ".role", "role", "Role") + t("h3", p + ".name", "", "Name") + (E || c.detail ? t("p", p + ".detail", "muted", "Details") : "") +
+        (E || c.email ? '<div class="copy">' + t("code", p + ".email", "", "Email address") + (E ? "" : '<button type="button" class="copy-btn">Copy</button>') + "</div>" : "") +
+        (E ? '<div class="ed">' + photoCtl + audSel(p) + del(p, "Remove") + "</div>" : "") + "</div>";
+    }).join("") + "</div>" + add("contacts", "Add contact") + "</div></section></main>";
+
+    h += '<footer><div class="wrap">' + t("p", "site.footer", "", "Footer text") + "</div></footer>";
+
+    if (!forSave) {
+      if (E) {
+        h += '<div class="edit-bar" role="region" aria-label="Editing"><p>Editing: click any outlined text to change it. Changes go live for everyone when you save.</p>' +
+          '<span class="status" role="status">' + esc(status) + "</span>" +
+          '<button type="button" id="ed-cancel"' + (saving ? " disabled" : "") + ">Discard changes</button>" +
+          '<button type="button" id="ed-save" class="primary"' + (saving ? " disabled" : "") + ">" + (saving ? "Saving…" : "Save changes") + "</button></div>";
+      } else if (canEdit) {
+        h += '<button type="button" class="edit-fab" id="ed-start">Edit page</button>';
+      }
+    }
+    return h;
+  }
+
+  function render() {
+    var fid = document.activeElement && document.activeElement.id;
+    app.innerHTML = page(editing, editing ? { who: "all", kind: "all" } : view, false);
+    document.body.classList.toggle("editing-on", editing);
+    if (fid) { var f = document.getElementById(fid); if (f) f.focus({ preventScroll: true }); }
+  }
+
+  function buildDoc() {
+    var C = "</" + "script>";
+    var json = JSON.stringify(state, null, 1).replace(/</g, "\\u003c");
+    return SKELETON + "\n<title>" + esc(state.site.name || "Choir") + "</title>\n" + HEAD_EXTRA + '\n<style id="css">' + document.getElementById("css").textContent + "</style>\n" +
+      '<div id="app">' + page(false, { who: "all", kind: "all" }, true) + "</div>\n" +
+      '<script type="application/json" id="state">' + json + C + '\n<script id="app-js">' + document.getElementById("app-js").textContent + C + "\n</body></html>";
+  }
+
+  var NEW = {
+    "news": function () { return { date: isoToday(), title: "", tag: "", urgent: false, "for": "all", body: "" }; },
+    "events": function () { return { date: isoToday(), title: "", note: "", kind: "rehearsal" }; },
+    "ensembles": function () { return { name: "", voices: "", desc: "", whenLabel: "Rehearsal:", when: "" }; },
+    "resources": function () { return { title: "", sub: "", url: "", "for": "all" }; },
+    "faq": function () { return { q: "", a: "", "for": "all" }; },
+    "social": function () { return { label: "", handle: "", url: "" }; },
+    "contacts": function () { return { role: "", name: "", detail: "", email: "", photo: "", "for": "all" }; },
+    "next.rows": function () { return { k: "", v: "" }; }
+  };
+
+  function addItem(path) {
+    var arr = get(path);
+    arr.push(NEW[path] ? NEW[path]() : "");
+    render();
+    var p = path + "." + (arr.length - 1);
+    var el = app.querySelector('[contenteditable][data-path="' + p + '"], [contenteditable][data-path^="' + p + '."]');
+    if (el) { el.scrollIntoView({ block: "center" }); el.focus(); }
+  }
+  function removeItem(path) {
+    var ks = path.split("."), idx = +ks.pop();
+    get(ks.join(".")).splice(idx, 1);
+    render();
+  }
+
+  async function save() {
+    if (saving || !artifactApi) return;
+    if (document.activeElement) document.activeElement.blur();
+    saving = true; status = ""; render();
+    try {
+      await artifactApi.publish(buildDoc());
+      status = "Saved. Reloading the page…"; render();
+    } catch (e) {
+      var c = e && e.code;
+      saving = false;
+      if (c === "conflict") status = "Someone saved a newer version first. The page is reloading with their changes, so these edits were not saved.";
+      else if (["not_writer", "not_granted", "not_declared", "consent_required", "capability_disabled", "capability_removed"].indexOf(c) > -1) {
+        status = "You can view this page but you don't have permission to save changes to it."; canEdit = false;
+      }
+      else if (c === "too_large") status = "The page is too large to save. Shorten some text, then save again.";
+      else if (c === "rate_limited") status = "You've saved several times in a row. Wait a minute, then save again.";
+      else status = "The page couldn't be saved just now. Try again in a moment.";
+      render();
+    }
+  }
+
+  function oneLine(s) { return s.replace(/\s*\n\s*/g, " "); }
+
+  app.addEventListener("input", function (e) {
+    var el = e.target;
+    if (el.matches && el.matches("[contenteditable][data-path]")) { set(el.dataset.path, oneLine(el.textContent)); return; }
+    if (el.matches && el.matches('input[type="url"][data-field]')) set(el.dataset.field, el.value.trim());
+  });
+  app.addEventListener("change", async function (e) {
+    var el = e.target;
+    if (!el.dataset || !el.dataset.photo) return;
+    var file = el.files && el.files[0], path = el.dataset.photo;
+    if (!file || !assetsApi) return;
+    if (!/^image\//.test(file.type)) { status = "That file isn't an image. Choose a JPG, PNG or similar photo."; render(); return; }
+    if (file.size > 20 * 1024 * 1024) { status = "That photo is larger than 20 MB. Choose a smaller one."; render(); return; }
+    status = "Uploading photo…"; render();
+    try {
+      var res = await assetsApi.upload(file);
+      set(path + ".photo", res.url);
+      status = "Photo added. Click Save changes to publish it.";
+    } catch (err) {
+      status = "The photo couldn't be uploaded. Try again, or try a smaller image.";
+    }
+    render();
+  });
+  app.addEventListener("change", function (e) {
+    var el = e.target;
+    if (!el.dataset || !el.dataset.field || el.type === "url") return;
+    set(el.dataset.field, el.type === "checkbox" ? el.checked : el.value);
+    render();
+  });
+  app.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && e.target.closest && e.target.closest("[contenteditable]")) { e.preventDefault(); e.target.blur(); }
+  });
+  app.addEventListener("paste", function (e) {
+    var el = e.target.closest && e.target.closest("[contenteditable]");
+    if (!el) return;
+    e.preventDefault();
+    var txt = oneLine((e.clipboardData || window.clipboardData).getData("text/plain"));
+    document.execCommand("insertText", false, txt);
+  });
+  app.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.who) {
+      view.who = b.dataset.who;
+      try { localStorage.setItem("choir-who", view.who); } catch (err) {}
+      render();
+    } else if (b.dataset.kind) { view.kind = b.dataset.kind; render(); }
+    else if (b.dataset.add) addItem(b.dataset.add);
+    else if (b.dataset.del) removeItem(b.dataset.del);
+    else if (b.dataset.unphoto) { set(b.dataset.unphoto + ".photo", ""); render(); }
+    else if (b.classList.contains("copy-btn")) {
+      var code = b.previousElementSibling;
+      var selectIt = function () { var r = document.createRange(); r.selectNodeContents(code); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selected"; };
+      try { navigator.clipboard.writeText(code.textContent).then(function () { b.textContent = "Copied"; }, selectIt); } catch (err) { selectIt(); }
+      setTimeout(function () { b.textContent = "Copy"; }, 2000);
+    }
+    else if (b.id === "ed-start") { editing = true; status = ""; render(); }
+    else if (b.id === "ed-cancel") { state = JSON.parse(savedJSON); editing = false; status = ""; render(); }
+    else if (b.id === "ed-save") save();
+  });
+
+  try { var w = localStorage.getItem("choir-who"); if (w === "students" || w === "parents") view.who = w; } catch (e) {}
+  render();
+  setInterval(function () { var cd = document.getElementById("countdown"); if (cd) cd.innerHTML = countdownInner(); }, 60000);
+
+  (async function () {
+    try {
+      if (!window.claude || !window.claude.use) return;
+      var a = await window.claude.use("artifact");
+      if (!a) return;
+      var u = await window.claude.use("user");
+      var ok = u ? await u.canEdit() : false;
+      if (ok) { artifactApi = a; canEdit = true; try { assetsApi = await window.claude.use("assets"); } catch (err) {} if (!editing) render(); }
+    } catch (e) {}
+  })();
+})();
+</script>
+</body></html>
