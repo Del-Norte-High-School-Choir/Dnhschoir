@@ -155,6 +155,7 @@ a.res-card:hover { border-color: var(--robe); }
 details, .faq-ed { border-top: 1px solid var(--line); padding-block: 0.9rem; }
 details:last-child, .faq-ed:last-of-type { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; list-style-position: outside; }
+.faq-link a { font-weight: 600; }
 details p, .faq-ed p { margin-top: 0.6rem; color: var(--muted); max-width: 44rem; }
 .faq-ed h3 { font-family: var(--font-body); font-size: 1.05rem; }
 .tag, .kind, .next dt, .person .role, .cal-date small, .news time { font-weight: 600; letter-spacing: 0.1em; }
@@ -234,7 +235,7 @@ body.editing-on .copy code { user-select: text; }
   .top .wrap { gap: 0.6rem; }
 }
 </style>
-<div id="app"><header class="top"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--robe)"/><path d="M13 22.5a3 3 0 1 1-2-2.8V9l10-2.5v12.6a3 3 0 1 1-2-2.8V10.1l-6 1.5z" fill="var(--on-robe)"/></svg><span>Del Norte High School Choir</span></a><nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#contact">Contact</a></nav><div class="who" role="group" aria-label="Show information for"><button type="button" id="who-all" data-who="all" aria-pressed="true">Everyone</button><button type="button" id="who-students" data-who="students" aria-pressed="false">Students</button><button type="button" id="who-parents" data-who="parents" aria-pressed="false">Parents</button></div></div></header><main id="top"><div class="hero"><div class="wrap hero-grid"><div><p data-path="hero.eyebrow" class="eyebrow">Del Norte High School Choir</p><h1><span data-path="hero.h1a">Where everyone,</span> <span data-path="hero.h1b" class="accent">has a voice.</span></h1><p data-path="hero.lede" class="lede">Rehearsal times, concert dates, dress code, practice tracks and forms for choir students and their families, all in one place.</p></div><aside class="next" aria-label="Next concert"><p data-path="next.label" class="eyebrow">Next concert</p><h2 data-path="next.title">Winter Concert</h2><dl><dt data-path="next.rows.0.k">Date</dt><dd><span data-path="next.rows.0.v">Thursday, December 10</span></dd><dt data-path="next.rows.1.k">Time</dt><dd><span data-path="next.rows.1.v">7:00 PM</span></dd><dt data-path="next.rows.2.k">Where</dt><dd><span data-path="next.rows.2.v">PAC</span></dd><dt data-path="next.rows.3.k">Attendance</dt><dd><span data-path="next.rows.3.v">Mandatory</span></dd><dt data-path="next.rows.4.k">Dress</dt><dd><span data-path="next.rows.4.v">Formal concert attire</span></dd></dl><div class="countdown" id="countdown"><div><b>17</b><small>days</small></div><div><b>2</b><small>hours</small></div></div></aside></div></div><div class="staff" aria-hidden="true"></div><section class="block" id="news"><div class="wrap"><div class="block-head"><div><p data-path="sec.news.eyebrow" class="eyebrow">What&#39;s new</p><h2 data-path="sec.news.title">Announcements</h2></div></div><div class="news"><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.0.title">Trimester II concert on December 10</span> <span data-path="news.0.tag" class="tag urgent">Mandatory</span></h3><p data-path="news.0.body">All choir students perform Thursday, December 10 at 7:00 PM in the PAC. Wear formal concert attire. If you can&#39;t attend, a parent or guardian must tell Mrs. Wong in writing at least 2 weeks ahead.</p></div></article><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.1.title">Follow the choir online</span> <span data-path="news.1.tag" class="tag">Everyone</span></h3><p data-path="news.1.body">Find performance videos, photos and reminders on Instagram (@dnhschoirs) and YouTube (@delnortehighschoolchoirs1709). Links are in the Where to find us section below.</p></div></article></div></div></section><section class="block" id="calendar"><div class="wrap"><div class="block-head"><div><p data-path="sec.calendar.eyebrow" class="eyebrow">Mark your calendar</p><h2 data-path="sec.calendar.title">Upcoming dates</h2></div><div class="filters" role="group" aria-label="Filter dates"><button type="button" id="f-all" data-kind="all" aria-pressed="true">All</button><button type="button" id="f-concert" data-kind="concert" aria-pressed="false">Performances</button><button type="button" id="f-rehearsal" data-kind="rehearsal" aria-pressed="false">Rehearsals</button><button type="button" id="f-event" data-kind="event" aria-pressed="false">Events</button></div></div><div class="cal"><div class="cal-row"><div class="cal-date"><small>Dec</small><b>10</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.11.title">Trimester II concert</h3><p data-path="events.11.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>23</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.12.title">Night at the Museum</h3><p data-path="events.12.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>25</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.13.title">Trimester II concert (final exam)</h3><p data-path="events.13.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>8</b><small>Mon</small></div><div class="cal-info"><h3 data-path="events.14.title">Night at the Museum</h3><p data-path="events.14.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>9</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.15.title">Music Open House</h3><p data-path="events.15.note">Council students only</p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>16</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.16.title">Eighth Grade Night performance</h3><p data-path="events.16.note">Mandatory</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>26</b><small>Wed</small></div><div class="cal-info"><h3 data-path="events.17.title">Concert dress rehearsal</h3><p data-path="events.17.note">Mandatory</p></div><span class="kind rehearsal">Rehearsal</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>27</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.18.title">Trimester III concert (final exam)</h3><p data-path="events.18.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Jun</small><b>3</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.19.title">Graduation</h3><p data-path="events.19.note">Mandatory</p></div><span class="kind concert">Performance</span></div></div><p data-path="sec.calendar.note" class="muted cal-note">Mandatory performances count toward your grade. If you can&#39;t attend one, a parent or guardian must tell the director in writing at least 2 weeks ahead.</p></div></section><section class="block" id="ensembles"><div class="wrap"><div class="block-head"><div><p data-path="sec.ens.eyebrow" class="eyebrow">Our groups</p><h2 data-path="sec.ens.title">Ensembles &amp; rehearsal times</h2></div><p data-path="sec.ens.note" class="muted">All rehearsals are in Room M116 unless noted.</p></div><div class="ens"><article><h3 data-path="ensembles.0.name">Concert Choir</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.0.desc">Our largest mixed ensemble, open to all grades with no audition.</p><p class="when"><strong><span data-path="ensembles.0.whenLabel">Class:</span></strong> <span data-path="ensembles.0.when">3rd period, daily</span></p></article><article><h3 data-path="ensembles.1.name">Chamber Singers</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.1.desc">Auditioned group of advanced singers. Performs at festivals, football games, and community events.</p><p class="when"><strong><span data-path="ensembles.1.whenLabel">Rehearsal:</span></strong> <span data-path="ensembles.1.when">3rd period, daily</span></p></article></div></div></section><section class="block" id="concert-dress"><div class="wrap"><div class="block-head"><div><p data-path="sec.dress.eyebrow" class="eyebrow">What to wear </p><h2 data-path="sec.dress.title">Concert dress</h2></div></div><div class="two"><div class="panel"><h3 data-path="panels.0.title">Formal concert attire</h3><ul class="check"><li><span data-path="panels.0.items.0">Choir robe (issued by the school)</span></li><li><span data-path="panels.0.items.1">Plain black dress pants or a floor-length black skirt</span></li><li><span data-path="panels.0.items.2">Black closed-toe dress shoes/heels and black socks</span></li><li><span data-path="panels.0.items.3">No large jewelry, hats or strong fragrance</span></li><li><span data-path="panels.0.items.4">No phones or bags on performer </span></li></ul></div><div class="panel"><h3 data-path="panels.1.title">In-formal concert attire</h3><ul class="check"><li><span data-path="panels.1.items.0">Long blue jeans</span></li><li><span data-path="panels.1.items.1">Choir shirts</span></li><li><span data-path="panels.1.items.2">Fun pop of color</span></li><li><span data-path="panels.1.items.3">No phones or bags on performer </span></li></ul></div></div></div></section><section class="block" id="faq"><div class="wrap"><div class="block-head"><div><p data-path="sec.faq.eyebrow" class="eyebrow">Questions</p><h2 data-path="sec.faq.title">Frequently asked</h2></div></div><div><details><summary>How long do concerts usually last?</summary><p>About 75–90 minutes, including a short intermission. Students should be picked up 20 minutes after the final song, once robes are returned and the stage is struck.</p></details><details><summary>Does my student need prior singing experience?</summary><p>No. Concert Choir is open to all grades with no audition. Chamber Singers is an auditioned group for advanced singers.</p></details><details><summary>How can I help as a parent?</summary><p>Join the Choir Boosters; talk to Mrs.Wong and your students about where and when to help out. Volunteers help with concessions, ushering, uniforms, and trip chaperoning.</p></details><details><summary>Where can I donate?</summary><p>You can donate online through the DNHS graystep</p></details></div></div></section><section class="block" id="follow"><div class="wrap"><div class="block-head"><div><p data-path="sec.social.eyebrow" class="eyebrow">Follow along</p><h2 data-path="sec.social.title">Where to find us</h2></div><p data-path="sec.social.note" class="muted">Performance videos, photos and reminders from the choir program.</p></div><div class="social"><a class="social-card" href="https://www.instagram.com/dnhschoirs" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></span><span class="social-text"><strong data-path="social.0.label">Instagram</strong><small data-path="social.0.handle">@dnhschoirs</small></span><span class="arrow" aria-hidden="true">↗</span></a><a class="social-card" href="https://www.youtube.com/@delnortehighschoolchoirs1709" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="social-text"><strong data-path="social.1.label">YouTube</strong><small data-path="social.1.handle">@delnortehighschoolchoirs1709</small></span><span class="arrow" aria-hidden="true">↗</span></a></div></div></section><section class="block" id="contact"><div class="wrap"><div class="block-head"><div><p data-path="sec.contact.eyebrow" class="eyebrow">Get in touch</p><h2 data-path="sec.contact.title">Contact</h2></div><p data-path="sec.contact.note" class="muted">Email is the best way to reach us. </p></div><div class="contact"><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">RW</span></div><span data-path="contacts.0.role" class="role">Director</span><h3 data-path="contacts.0.name">Ruth Wong</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">CN</span></div><span data-path="contacts.1.role" class="role">President </span><h3 data-path="contacts.1.name">Chloe (Catt) Nguyen</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">AM</span></div><span data-path="contacts.2.role" class="role">Vice President</span><h3 data-path="contacts.2.name">Alyssa Milliron</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">SL</span></div><span data-path="contacts.3.role" class="role">PARLIAMENTARIAN/Fundraising Officer</span><h3 data-path="contacts.3.name">Siera Liu</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">YS</span></div><span data-path="contacts.4.role" class="role">Wed-Designer/Logistics lead</span><h3 data-path="contacts.4.name">Yahvi Sanam</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">ZK</span></div><span data-path="contacts.5.role" class="role">Social Media Manager</span><h3 data-path="contacts.5.name">Zahra Kamran</h3></div></div></div></section></main><footer><div class="wrap"><p data-path="site.footer">Del Norte High School Choir · 16601 Nighthawk Ln, San Diego, CA 92127</p></div></footer></div>
+<div id="app"><header class="top"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--robe)"></circle><path d="M13 22.5a3 3 0 1 1-2-2.8V9l10-2.5v12.6a3 3 0 1 1-2-2.8V10.1l-6 1.5z" fill="var(--on-robe)"></path></svg><span>Del Norte High School Choir</span></a><nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#donate">Donate</a><a href="#contact">Contact</a></nav></div></header><main id="top"><div class="hero"><div class="wrap hero-grid"><div><p data-path="hero.eyebrow" class="eyebrow">Del Norte High School Choir</p><h1><span data-path="hero.h1a">Where everyone,</span> <span data-path="hero.h1b" class="accent">has a voice.</span></h1><p data-path="hero.lede" class="lede">Rehearsal times, concert dates and dress code, all in one place.</p></div><aside class="next" aria-label="Next concert"><p data-path="next.label" class="eyebrow">Next concert</p><h2 data-path="next.title">Winter Concert</h2><dl><dt data-path="next.rows.0.k">Date</dt><dd><span data-path="next.rows.0.v">Thursday, December 10</span></dd><dt data-path="next.rows.1.k">Time</dt><dd><span data-path="next.rows.1.v">7:00 PM</span></dd><dt data-path="next.rows.2.k">Where</dt><dd><span data-path="next.rows.2.v">PAC</span></dd><dt data-path="next.rows.3.k">Dress</dt><dd><span data-path="next.rows.3.v">Formal concert attire</span></dd></dl><div class="countdown" id="countdown"><div><b>6</b><small>days</small></div><div><b>16</b><small>hours</small></div></div></aside></div></div><div class="staff" aria-hidden="true"></div><section class="block" id="news"><div class="wrap"><div class="block-head"><div><p data-path="sec.news.eyebrow" class="eyebrow">What's new</p><h2 data-path="sec.news.title">Announcements</h2></div></div><div class="news"><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.0.title">Holiday Concert on December 10</span> <span data-path="news.0.tag" class="tag urgent">Mandatory</span></h3><p data-path="news.0.body">All choir students perform Thursday, December 10 at 7:00 PM in the PAC. Wear formal concert attire. If you can't attend, a parent or guardian must tell Mrs. Wong in writing at least 2 weeks ahead.</p></div></article><article><time datetime="2026-11-24">Nov 24</time><div><h3><span data-path="news.1.title">Follow the choir online</span> <span data-path="news.1.tag" class="tag">Everyone</span></h3><p data-path="news.1.body">Find performance videos, photos and reminders on Instagram (@dnhschoirs) and YouTube (@delnortehighschoolchoirs1709). Links are in the Where to find us section below.</p></div></article></div></div></section><section class="block" id="calendar"><div class="wrap"><div class="block-head"><div><p data-path="sec.calendar.eyebrow" class="eyebrow">Mark your calendar</p><h2 data-path="sec.calendar.title">Upcoming dates</h2></div><div class="filters" role="group" aria-label="Filter dates"><button type="button" id="f-all" data-kind="all" aria-pressed="true">All</button><button type="button" id="f-concert" data-kind="concert" aria-pressed="false">Performances</button><button type="button" id="f-rehearsal" data-kind="rehearsal" aria-pressed="false">Rehearsals</button><button type="button" id="f-event" data-kind="event" aria-pressed="false">Events</button></div></div><div class="cal"><div class="cal-row"><div class="cal-date"><small>Dec</small><b>10</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.11.title">Holiday Concert</h3><p data-path="events.11.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Dec</small><b>17</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.20.title">Field trip: singing at Del Sur and Stone Ranch</h3><p data-path="events.20.note">1:00–2:15 PM</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Dec</small><b>18</b><small>Fri</small></div><div class="cal-info"><h3 data-path="events.21.title">Del Norte staff holiday party performance</h3><p data-path="events.21.note">Starts at 1:45 PM · done by 2:00 PM</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>23</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.12.title">Night at the Museum</h3><p data-path="events.12.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Feb</small><b>25</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.13.title">Trimester II concert (final exam)</h3><p data-path="events.13.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>8</b><small>Mon</small></div><div class="cal-info"><h3 data-path="events.14.title">Night at the Museum</h3><p data-path="events.14.note"></p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>9</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.15.title">Music Open House</h3><p data-path="events.15.note">Council students only</p></div><span class="kind event">Event</span></div><div class="cal-row"><div class="cal-date"><small>Mar</small><b>16</b><small>Tue</small></div><div class="cal-info"><h3 data-path="events.16.title">Eighth Grade Night performance</h3><p data-path="events.16.note">Mandatory</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>26</b><small>Wed</small></div><div class="cal-info"><h3 data-path="events.17.title">Concert dress rehearsal</h3><p data-path="events.17.note">Mandatory</p></div><span class="kind rehearsal">Rehearsal</span></div><div class="cal-row"><div class="cal-date"><small>May</small><b>27</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.18.title">Trimester III concert</h3><p data-path="events.18.note">Mandatory · 7:00 PM · PAC</p></div><span class="kind concert">Performance</span></div><div class="cal-row"><div class="cal-date"><small>Jun</small><b>3</b><small>Thu</small></div><div class="cal-info"><h3 data-path="events.19.title">Graduation</h3><p data-path="events.19.note">Mandatory</p></div><span class="kind concert">Performance</span></div></div><p data-path="sec.calendar.note" class="muted cal-note">Mandatory performances count toward your grade. If you can't attend one, a parent or guardian must tell the director in writing at least 2 weeks ahead.</p></div></section><section class="block" id="ensembles"><div class="wrap"><div class="block-head"><div><p data-path="sec.ens.eyebrow" class="eyebrow">Our groups</p><h2 data-path="sec.ens.title">Ensembles &amp; rehearsal times</h2></div><p data-path="sec.ens.note" class="muted">All rehearsals are in Room M116 unless noted.</p></div><div class="ens"><article><h3 data-path="ensembles.0.name">Concert Choir</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.0.desc">Our largest mixed ensemble, open to all grades with no audition.</p><p class="when"><strong><span data-path="ensembles.0.whenLabel">Class:</span></strong> <span data-path="ensembles.0.when">3rd period, daily</span></p></article><article><h3 data-path="ensembles.1.name">Chamber Singers</h3><div class="voices"><span>S</span><span>A</span><span>T</span><span>B</span></div><p data-path="ensembles.1.desc">Auditioned group of advanced singers. Performs at festivals, football games, and community events.</p><p class="when"><strong><span data-path="ensembles.1.whenLabel">Rehearsal:</span></strong> <span data-path="ensembles.1.when">3rd period, daily</span></p></article></div></div></section><section class="block" id="concert-dress"><div class="wrap"><div class="block-head"><div><p data-path="sec.dress.eyebrow" class="eyebrow">What to wear </p><h2 data-path="sec.dress.title">Concert dress</h2></div></div><div class="two"><div class="panel"><h3 data-path="panels.0.title">Formal concert attire</h3><ul class="check"><li><span data-path="panels.0.items.0">Choir robe (issued by the school)</span></li><li><span data-path="panels.0.items.1">Plain black dress pants or a floor-length black skirt</span></li><li><span data-path="panels.0.items.2">Black closed-toe dress shoes/heels and black socks</span></li><li><span data-path="panels.0.items.3">No large jewelry, hats or strong fragrance</span></li><li><span data-path="panels.0.items.4">No phones or bags on performer </span></li></ul></div><div class="panel"><h3 data-path="panels.1.title">In-formal concert attire</h3><ul class="check"><li><span data-path="panels.1.items.0">Long blue jeans</span></li><li><span data-path="panels.1.items.1">Choir shirts</span></li><li><span data-path="panels.1.items.2">Fun pop of color</span></li><li><span data-path="panels.1.items.3">No phones or bags on performer </span></li></ul></div></div></div></section><section class="block" id="faq"><div class="wrap"><div class="block-head"><div><p data-path="sec.faq.eyebrow" class="eyebrow">Questions</p><h2 data-path="sec.faq.title">Frequently asked</h2></div></div><div><details><summary>How long do concerts usually last?</summary><p>About 75–90 minutes, including a short intermission. Students should be picked up 20 minutes after the final song, once robes are returned and the stage is struck.</p></details><details><summary>Does my student need prior singing experience?</summary><p>No. Concert Choir is open to all grades with no audition. Chamber Singers is an auditioned group for advanced singers.</p></details><details><summary>How can I help as a parent?</summary><p>Join the Choir Boosters; talk to Mrs.Wong and your students about where and when to help out. Volunteers help with concessions, ushering, uniforms, and trip chaperoning.</p></details><details><summary>Where can I donate?</summary><p>You can donate online through the DNHS graystep</p><p class="faq-link"><a href="https://pusd.graystep.com/Index.aspx#/1/product/10430" target="_blank" rel="noopener">Donate on Graystep ↗</a></p></details></div></div></section><section class="block" id="follow"><div class="wrap"><div class="block-head"><div><p data-path="sec.social.eyebrow" class="eyebrow">Follow along</p><h2 data-path="sec.social.title">Where to find us</h2></div><p data-path="sec.social.note" class="muted">Performance videos, photos and reminders from the choir program.</p></div><div class="social"><a class="social-card" href="https://www.instagram.com/dnhschoirs" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></span><span class="social-text"><strong data-path="social.0.label">Instagram</strong><small data-path="social.0.handle">@dnhschoirs</small></span><span class="arrow" aria-hidden="true">↗</span></a><a class="social-card" href="https://www.youtube.com/@delnortehighschoolchoirs1709" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg></span><span class="social-text"><strong data-path="social.1.label">YouTube</strong><small data-path="social.1.handle">@delnortehighschoolchoirs1709</small></span><span class="arrow" aria-hidden="true">↗</span></a></div></div></section><section class="block" id="donate"><div class="wrap"><div class="block-head"><div><p data-path="sec.donate.eyebrow" class="eyebrow">Support the choir</p><h2 data-path="sec.donate.title">Donate</h2></div><p data-path="sec.donate.note" class="muted">Donations are made securely through the Poway Unified School District's Graystep online store.</p></div><div class="social"><a class="social-card" href="https://pusd.graystep.com/Index.aspx#/1/product/10430" target="_blank" rel="noopener"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></span><span class="social-text"><strong data-path="donate.0.label">Donate to DNHS Choir</strong><small data-path="donate.0.handle">pusd.graystep.com</small></span><span class="arrow" aria-hidden="true">↗</span></a></div></div></section><section class="block" id="contact"><div class="wrap"><div class="block-head"><div><p data-path="sec.contact.eyebrow" class="eyebrow">Get in touch</p><h2 data-path="sec.contact.title">Contact</h2></div><p data-path="sec.contact.note" class="muted">Email is the best way to reach us. </p></div><div class="contact"><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">RW</span></div><span data-path="contacts.0.role" class="role">Director</span><h3 data-path="contacts.0.name">Ruth Wong</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">CN</span></div><span data-path="contacts.1.role" class="role">President </span><h3 data-path="contacts.1.name">Chloe (Catt) Nguyen</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">AM</span></div><span data-path="contacts.2.role" class="role">Vice President</span><h3 data-path="contacts.2.name">Alyssa Milliron</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">SL</span></div><span data-path="contacts.3.role" class="role">PARLIAMENTARIAN/Fundraising Officer</span><h3 data-path="contacts.3.name">Sierra Liu</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">YS</span></div><span data-path="contacts.4.role" class="role">Wed-Designer/Logistics lead</span><h3 data-path="contacts.4.name">Yahvi Sanam</h3></div><div class="person"><div class="photo empty"><span class="photo-empty" aria-hidden="true">ZK</span></div><span data-path="contacts.5.role" class="role">Social Media Manager</span><h3 data-path="contacts.5.name">Zahra Kamran</h3></div></div></div></section></main><footer><div class="wrap"><p data-path="site.footer">Del Norte High School Choir · 16601 Nighthawk Ln, San Diego, CA 92127</p></div></footer></div>
 <script type="application/json" id="state">{
  "site": {
   "name": "Del Norte High School Choir",
@@ -244,7 +245,7 @@ body.editing-on .copy code { user-select: text; }
   "eyebrow": "Del Norte High School Choir",
   "h1a": "Where everyone,",
   "h1b": "has a voice.",
-  "lede": "Rehearsal times, concert dates, dress code, practice tracks and forms for choir students and their families, all in one place."
+  "lede": "Rehearsal times, concert dates and dress code, all in one place."
  },
  "next": {
   "label": "Next concert",
@@ -262,10 +263,6 @@ body.editing-on .copy code { user-select: text; }
    {
     "k": "Where",
     "v": "PAC"
-   },
-   {
-    "k": "Attendance",
-    "v": "Mandatory"
    },
    {
     "k": "Dress",
@@ -313,12 +310,17 @@ body.editing-on .copy code { user-select: text; }
    "eyebrow": "Get in touch",
    "title": "Contact",
    "note": "Email is the best way to reach us. "
+  },
+  "donate": {
+   "eyebrow": "Support the choir",
+   "title": "Donate",
+   "note": "Donations are made securely through the Poway Unified School District's Graystep online store."
   }
  },
  "news": [
   {
    "date": "2026-11-24",
-   "title": "Trimester II concert on December 10",
+   "title": "Holiday Concert on December 10",
    "tag": "Mandatory",
    "urgent": true,
    "for": "all",
@@ -402,7 +404,7 @@ body.editing-on .copy code { user-select: text; }
   },
   {
    "date": "2026-12-10",
-   "title": "Trimester II concert",
+   "title": "Holiday Concert",
    "note": "Mandatory · 7:00 PM · PAC",
    "kind": "concert"
   },
@@ -444,7 +446,7 @@ body.editing-on .copy code { user-select: text; }
   },
   {
    "date": "2027-05-27",
-   "title": "Trimester III concert (final exam)",
+   "title": "Trimester III concert",
    "note": "Mandatory · 7:00 PM · PAC",
    "kind": "concert"
   },
@@ -452,6 +454,18 @@ body.editing-on .copy code { user-select: text; }
    "date": "2027-06-03",
    "title": "Graduation",
    "note": "Mandatory",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Field trip: singing at Del Sur and Stone Ranch",
+   "note": "1:00–2:15 PM",
+   "kind": "concert"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Del Norte staff holiday party performance",
+   "note": "Starts at 1:45 PM · done by 2:00 PM",
    "kind": "concert"
   }
  ],
@@ -551,7 +565,9 @@ body.editing-on .copy code { user-select: text; }
   {
    "q": "Where can I donate?",
    "a": "You can donate online through the DNHS graystep",
-   "for": "all"
+   "for": "all",
+   "url": "https://pusd.graystep.com/Index.aspx#/1/product/10430",
+   "linkText": "Donate on Graystep"
   }
  ],
  "social": [
@@ -590,7 +606,7 @@ body.editing-on .copy code { user-select: text; }
   },
   {
    "role": "PARLIAMENTARIAN/Fundraising Officer",
-   "name": "Siera Liu",
+   "name": "Sierra Liu",
    "detail": "",
    "email": "",
    "for": "all"
@@ -608,6 +624,13 @@ body.editing-on .copy code { user-select: text; }
    "detail": "",
    "email": "",
    "for": "all"
+  }
+ ],
+ "donate": [
+  {
+   "label": "Donate to DNHS Choir",
+   "handle": "pusd.graystep.com",
+   "url": "https://pusd.graystep.com/Index.aspx#/1/product/10430"
   }
  ]
 }</script>
@@ -654,6 +677,7 @@ body.editing-on .copy code { user-select: text; }
     var w = String(name || "").replace(/\(.*?\)/g, " ").split(/\s+/).filter(function (x) { return /[A-Za-z]/.test(x); });
     return w.slice(0, 2).map(function (x) { return x.match(/[A-Za-z]/)[0].toUpperCase(); }).join("");
   }
+  var HEART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
   var CAMERA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
 
   function countdownInner() {
@@ -678,8 +702,8 @@ body.editing-on .copy code { user-select: text; }
     }
     function del(path, text) { return '<button type="button" class="ed-del" data-del="' + path + '" aria-label="Remove">' + (text || "✕") + "</button>"; }
     function add(path, label) { return E ? '<button type="button" class="ed-add" data-add="' + path + '">+ ' + label + "</button>" : ""; }
-    function fits(f) { return E || V.who === "all" || !f || f === "all" || f === V.who; }
-    function audSel(p) { return "<label>Show to " + sel(p + ".for", AUD, "Show to") + "</label>"; }
+    function fits(f) { return true; }
+    function audSel(p) { return ""; }
     function head(key, right, noteBelow) {
       var s = "sec." + key, note = get(s + ".note");
       return '<div class="block-head"><div>' + t("p", s + ".eyebrow", "eyebrow", "Small label") + t("h2", s + ".title", "", "Section heading") + "</div>" +
@@ -692,10 +716,8 @@ body.editing-on .copy code { user-select: text; }
     h += '<header class="top"><div class="wrap">' +
       (E ? '<span class="brand">' + LOGO + t("span", "site.name", "", "Choir name") + "</span>"
          : '<a class="brand" href="#top">' + LOGO + "<span>" + esc(state.site.name) + "</span></a>") +
-      '<nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#contact">Contact</a></nav>' +
-      (E ? "" : '<div class="who" role="group" aria-label="Show information for">' + AUD.map(function (a) {
-        return '<button type="button" id="who-' + a[0] + '" data-who="' + a[0] + '" aria-pressed="' + (V.who === a[0]) + '">' + a[1] + "</button>";
-      }).join("") + "</div>") + "</div></header>";
+      '<nav class="sections" aria-label="Page sections"><a href="#news">News</a><a href="#calendar">Calendar</a><a href="#ensembles">Ensembles</a><a href="#concert-dress">Concert dress</a><a href="#faq">FAQ</a><a href="#follow">Follow us</a><a href="#donate">Donate</a><a href="#contact">Contact</a></nav>' +
+      "</div></header>";
 
     // Hero
     h += '<main id="top"><div class="hero"><div class="wrap hero-grid"><div>' + t("p", "hero.eyebrow", "eyebrow", "School and season") +
@@ -765,17 +787,25 @@ body.editing-on .copy code { user-select: text; }
     // FAQ
     h += '<section class="block" id="faq"><div class="wrap">' + head("faq") + "<div>" + indexed(state.faq).filter(function (x) { return fits(x[0].for); }).map(function (x) {
       var f = x[0], p = "faq." + x[1];
-      if (E) return '<div class="faq-ed">' + t("h3", p + ".q", "", "Question") + t("p", p + ".a", "", "Answer") + '<div class="ed">' + audSel(p) + del(p, "Remove") + "</div></div>";
-      return "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>";
+      var fl = /^https:\/\//i.test(f.url || "") ? '<p class="faq-link"><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.linkText || "Open link") + ' ↗</a></p>' : "";
+      if (E) return '<div class="faq-ed">' + t("h3", p + ".q", "", "Question") + t("p", p + ".a", "", "Answer") + '<div class="ed"><input type="url" placeholder="Optional link, starting with https://" data-field="' + p + '.url" value="' + esc(f.url) + '" aria-label="Link address">' + del(p, "Remove") + "</div></div>";
+      return "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p>" + fl + "</details>";
     }).join("") + "</div>" + add("faq", "Add question") + "</div></section>";
 
+    function cards(key, addLabel, icon) {
+      return '<div class="social">' + indexed(state[key] || []).map(function (x) {
+        var s = x[0], p = key + "." + x[1], ok = /^https:\/\//i.test(s.url || "");
+        var inner = '<span class="social-icon" aria-hidden="true">' + (icon || platformIcon(s.url)) + '</span><span class="social-text">' + t("strong", p + ".label", "", "Name") + t("small", p + ".handle", "", "Short description") + "</span>";
+        if (E) return '<div class="social-card">' + inner + '<div class="ed"><input type="url" placeholder="Paste link, starting with https://" data-field="' + p + '.url" value="' + esc(s.url) + '" aria-label="Link address">' + del(p, "Remove") + "</div></div>";
+        return ok ? '<a class="social-card" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + inner + '<span class="arrow" aria-hidden="true">↗</span></a>' : '<div class="social-card">' + inner + "</div>";
+      }).join("") + "</div>" + add(key, addLabel);
+    }
+
     // Where to find us
-    h += '<section class="block" id="follow"><div class="wrap">' + head("social") + '<div class="social">' + indexed(state.social || []).map(function (x) {
-      var s = x[0], p = "social." + x[1], ok = /^https:\/\//i.test(s.url || "");
-      var inner = '<span class="social-icon" aria-hidden="true">' + platformIcon(s.url) + '</span><span class="social-text">' + t("strong", p + ".label", "", "Name, e.g. Instagram") + t("small", p + ".handle", "", "Account name") + "</span>";
-      if (E) return '<div class="social-card">' + inner + '<div class="ed"><input type="url" placeholder="Paste link, starting with https://" data-field="' + p + '.url" value="' + esc(s.url) + '" aria-label="Link address">' + del(p, "Remove") + "</div></div>";
-      return ok ? '<a class="social-card" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + inner + '<span class="arrow" aria-hidden="true">↗</span></a>' : '<div class="social-card">' + inner + "</div>";
-    }).join("") + "</div>" + add("social", "Add link") + "</div></section>";
+    h += '<section class="block" id="follow"><div class="wrap">' + head("social") + cards("social", "Add link") + "</div></section>";
+
+    // Donate
+    h += '<section class="block" id="donate"><div class="wrap">' + head("donate") + cards("donate", "Add donation link", HEART) + "</div></section>";
 
     // Contacts
     h += '<section class="block" id="contact"><div class="wrap">' + head("contact") + '<div class="contact">' + indexed(state.contacts).filter(function (x) { return fits(x[0].for); }).map(function (x) {
@@ -826,6 +856,7 @@ body.editing-on .copy code { user-select: text; }
     "resources": function () { return { title: "", sub: "", url: "", "for": "all" }; },
     "faq": function () { return { q: "", a: "", "for": "all" }; },
     "social": function () { return { label: "", handle: "", url: "" }; },
+    "donate": function () { return { label: "", handle: "", url: "" }; },
     "contacts": function () { return { role: "", name: "", detail: "", email: "", photo: "", "for": "all" }; },
     "next.rows": function () { return { k: "", v: "" }; }
   };
@@ -927,7 +958,6 @@ body.editing-on .copy code { user-select: text; }
     else if (b.id === "ed-save") save();
   });
 
-  try { var w = localStorage.getItem("choir-who"); if (w === "students" || w === "parents") view.who = w; } catch (e) {}
   render();
   setInterval(function () { var cd = document.getElementById("countdown"); if (cd) cd.innerHTML = countdownInner(); }, 60000);
 
